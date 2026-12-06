@@ -1,5 +1,7 @@
 # Cờ vua (web)
 
+**Chơi ngay:** https://co-vua-hkr8.onrender.com/
+
 Game cờ vua chạy trên trình duyệt, dùng được trên điện thoại và máy tính, với 4 chế độ:
 
 - **Chơi với máy**: 12 cấp độ, chọn cầm Trắng/Đen/ngẫu nhiên, có đồng hồ, **gợi ý nước đi**, hoàn tác (khi không tính giờ) và **Elo luyện tập** (lưu trên máy, kèm gợi ý cấp độ vừa sức).
@@ -192,7 +194,7 @@ tests/
 
 1. Đăng nhập [render.com](https://render.com), chọn **New → Blueprint**, rồi chọn repo `phamson295/Co_vua` và nhánh `ccr-28d99950-0jq5lv`.
 2. Render đọc file `render.yaml`, tự chạy `npm install` và `npm start`. Cổng được Render cấp qua biến `PORT`.
-3. Khi xong, Render cấp một địa chỉ dạng `https://co-vua.onrender.com`. Mở địa chỉ này trên điện thoại. Kết nối online dùng `wss://` tự động.
+3. Khi xong, Render cấp một địa chỉ dạng `https://co-vua-xxxx.onrender.com` (bản đang chạy: https://co-vua-hkr8.onrender.com/). Mở địa chỉ này trên điện thoại. Kết nối online dùng `wss://` tự động.
 
 Gói miễn phí của Render sẽ tạm ngủ sau một thời gian không có truy cập, lần mở đầu có thể chậm vài chục giây. Phòng online đang chờ cũng sẽ mất khi server khởi động lại.
 
